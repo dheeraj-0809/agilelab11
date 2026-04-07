@@ -1,0 +1,1479 @@
+[2026-04-06T05:10:59.925Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-06T05:10:59.925Z] Start: Resolving Remote for VSC start
+[2026-04-06T05:10:59.926Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:10:59.948Z] Stop (22 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:10:59.949Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:10:59.969Z] Stop (20 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:10:59.970Z] Start: Inspecting container
+[2026-04-06T05:10:59.971Z] Stop (1 ms): Inspecting container
+[2026-04-06T05:10:59.971Z] Start: Run in container: /bin/sh
+[2026-04-06T05:10:59.975Z] Start: Run in container: uname -m
+[2026-04-06T05:11:00.029Z] x86_64
+[2026-04-06T05:11:00.029Z] 
+[2026-04-06T05:11:00.029Z] Stop (54 ms): Run in container: uname -m
+[2026-04-06T05:11:00.029Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:11:00.033Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-06T05:11:00.033Z] 
+[2026-04-06T05:11:00.033Z] Stop (4 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:11:00.034Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:11:00.037Z] Stop (3 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:11:00.040Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:11:00.043Z] 
+[2026-04-06T05:11:00.043Z] 
+[2026-04-06T05:11:00.043Z] Stop (3 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:11:00.043Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:00.051Z] 
+[2026-04-06T05:11:00.051Z] 
+[2026-04-06T05:11:00.051Z] Stop (8 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:00.051Z] Start: Run in container: test -f '/home/vscode/.vscode-remote/data/Machine/settings.json'
+[2026-04-06T05:11:00.053Z] 
+[2026-04-06T05:11:00.053Z] 
+[2026-04-06T05:11:00.053Z] Exit code 1
+[2026-04-06T05:11:00.053Z] Stop (2 ms): Run in container: test -f '/home/vscode/.vscode-remote/data/Machine/settings.json'
+[2026-04-06T05:11:00.054Z] Start: Run in container: which apt dpkg snap dnf yum rpm apk docker git gh kubectl podman curl wget ssh scp rsync gpg ps lsof netstat top tree find grep zip unzip tar gzip bzip2 xz || ********
+[2026-04-06T05:11:00.066Z] /sbin/apk
+/usr/local/bin/git
+/usr/bin/curl
+/usr/bin/wget
+/usr/bin/ssh
+/usr/bin/scp
+/usr/bin/rsync
+/usr/bin/gpg
+/bin/ps
+/usr/bin/lsof
+/bin/netstat
+/usr/bin/top
+/usr/bin/tree
+/usr/bin/find
+/bin/grep
+/usr/bin/zip
+/usr/bin/unzip
+/bin/tar
+/bin/gzip
+/usr/bin/bzip2
+/usr/bin/xz
+[2026-04-06T05:11:00.067Z] which: no apt in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no dpkg in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no snap in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no dnf in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no yum in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no rpm in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no docker in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no gh in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no kubectl in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+which: no podman in (/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin)
+[2026-04-06T05:11:00.067Z] Stop (13 ms): Run in container: which apt dpkg snap dnf yum rpm apk docker git gh kubectl podman curl wget ssh scp rsync gpg ps lsof netstat top tree find grep zip unzip tar gzip bzip2 xz || ********
+[2026-04-06T05:11:00.067Z] Start: Run in container: mkdir -p '/home/vscode/.vscode-remote/data/Machine' && cat >'/home/vscode/.vscode-remote/data/Machine/settings.json' <<'settingsJSON'
+[2026-04-06T05:11:00.080Z] 
+[2026-04-06T05:11:00.080Z] 
+[2026-04-06T05:11:00.080Z] Stop (13 ms): Run in container: mkdir -p '/home/vscode/.vscode-remote/data/Machine' && cat >'/home/vscode/.vscode-remote/data/Machine/settings.json' <<'settingsJSON'
+[2026-04-06T05:11:00.080Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:11:00.087Z] 
+[2026-04-06T05:11:00.087Z] 
+[2026-04-06T05:11:00.087Z] Stop (7 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:11:00.087Z] Start: Run in container: test -f '/home/vscode/.vscode-remote/data/User/mcp.json'
+[2026-04-06T05:11:00.089Z] 
+[2026-04-06T05:11:00.089Z] 
+[2026-04-06T05:11:00.089Z] Exit code 1
+[2026-04-06T05:11:00.089Z] Stop (2 ms): Run in container: test -f '/home/vscode/.vscode-remote/data/User/mcp.json'
+[2026-04-06T05:11:00.090Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-06T05:11:00.090Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:00.093Z] 
+[2026-04-06T05:11:00.093Z] 
+[2026-04-06T05:11:00.093Z] Exit code 1
+[2026-04-06T05:11:00.093Z] Stop (3 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:00.093Z] Start: Run in container: /bin/sh
+[2026-04-06T05:11:00.097Z] Start: Run in container: apk info | grep -e '^libstdc++$' || (apk update && apk add libstdc++)
+[2026-04-06T05:11:00.097Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:00.099Z] 
+[2026-04-06T05:11:00.099Z] 
+[2026-04-06T05:11:00.099Z] Exit code 1
+[2026-04-06T05:11:00.099Z] Stop (2 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:00.099Z] Installing VS Code Server for commit e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-06T05:11:00.101Z] Start: Downloading VS Code Server
+[2026-04-06T05:11:00.101Z] e7fb5e96c0730b9deb70b33781f98e2f35975036 linux-alpine stable
+[2026-04-06T05:11:00.103Z] URL: https://update.code.visualstudio.com/commit:e7fb5e96c0730b9deb70b33781f98e2f35975036/server-linux-alpine/stable
+[2026-04-06T05:11:00.103Z] Path: /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz
+[2026-04-06T05:11:00.103Z] Starting download.
+[2026-04-06T05:11:00.561Z] libstdc++
+[2026-04-06T05:11:00.561Z] 
+[2026-04-06T05:11:00.561Z] Stop (464 ms): Run in container: apk info | grep -e '^libstdc++$' || (apk update && apk add libstdc++)
+[2026-04-06T05:11:01.988Z] Downloading data.
+[2026-04-06T05:11:03.638Z] Stop (3537 ms): Downloading VS Code Server
+[2026-04-06T05:11:03.639Z] Start: Unpacking VS Code Server
+[2026-04-06T05:11:03.639Z] e7fb5e96c0730b9deb70b33781f98e2f35975036 linux-alpine stable  
+[2026-04-06T05:11:03.639Z] Start: Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036_1775452263639
+[2026-04-06T05:11:05.652Z] Stop (2013 ms): Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036_1775452263639
+[2026-04-06T05:11:05.653Z] Stop (2014 ms): Unpacking VS Code Server
+[2026-04-06T05:11:05.653Z] Start: Run in container: mkdir -p '/home/vscode/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:05.659Z] 
+[2026-04-06T05:11:05.659Z] 
+[2026-04-06T05:11:05.659Z] Stop (6 ms): Run in container: mkdir -p '/home/vscode/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:05.659Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' && cd '/vscode/bin/linux-alpine' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-04-06T05:11:05.660Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:05.663Z] 
+[2026-04-06T05:11:05.663Z] 
+[2026-04-06T05:11:05.663Z] Stop (3 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:05.663Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:05.686Z] 
+[2026-04-06T05:11:05.686Z] 
+[2026-04-06T05:11:05.686Z] Stop (27 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' && cd '/vscode/bin/linux-alpine' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-04-06T05:11:05.698Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-06T05:11:05.698Z] 
+[2026-04-06T05:11:05.698Z] Stop (35 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:05.698Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-06T05:11:05.699Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:05.700Z] 
+[2026-04-06T05:11:05.701Z] 
+[2026-04-06T05:11:05.701Z] Stop (2 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:05.701Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:11:06.021Z] Stop (320 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:11:06.022Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:06.028Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-06T05:11:06.028Z] 
+[2026-04-06T05:11:06.028Z] Stop (6 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:06.028Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:11:06.033Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:11:06.036Z] Running extension host agents:
+[]
+[2026-04-06T05:11:06.036Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null || (umask 377 && echo '2a21292a-4998-4f59-ba8c-666f6deb77d8' >'/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' && mv -n '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' && rm -f '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' && cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036')
+[2026-04-06T05:11:06.050Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-06T05:11:06.050Z] 
+[2026-04-06T05:11:06.050Z] Stop (14 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null || (umask 377 && echo '2a21292a-4998-4f59-ba8c-666f6deb77d8' >'/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' && mv -n '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' && rm -f '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-a33bbffd-83bd-47ff-89c4-6575807ad4dc' && cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036')
+[2026-04-06T05:11:06.050Z] Start: Starting VS Code Server
+[2026-04-06T05:11:06.051Z] Start: Preparing Extensions
+[2026-04-06T05:11:06.051Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:06.055Z] 
+[2026-04-06T05:11:06.056Z] 
+[2026-04-06T05:11:06.056Z] Stop (5 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:06.056Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && chown -R vscode /vscode/extensionsCache
+[2026-04-06T05:11:06.064Z] 
+[2026-04-06T05:11:06.064Z] 
+[2026-04-06T05:11:06.064Z] Stop (8 ms): Run in container: mkdir -p '/vscode/extensionsCache' && chown -R vscode /vscode/extensionsCache
+[2026-04-06T05:11:06.064Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/vscode/.vscode-remote/extensionsCache' || ********
+[2026-04-06T05:11:06.070Z] 
+[2026-04-06T05:11:06.071Z] 
+[2026-04-06T05:11:06.071Z] Stop (7 ms): Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/vscode/.vscode-remote/extensionsCache' || ********
+[2026-04-06T05:11:06.071Z] Stop (20 ms): Preparing Extensions
+[2026-04-06T05:11:06.072Z] Start: Run in container: /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --install-extension ms-vscode.live-server --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+[2026-04-06T05:11:06.378Z] *
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+[2026-04-06T05:11:06.386Z] Server bound to 127.0.0.1:37397 (IPv4)
+Extension host agent listening on 37397
+
+[2026-04-06T05:11:06.387Z] Stop (337 ms): Starting VS Code Server
+[2026-04-06T05:11:06.387Z] Start: Run in container: echo 37397 >'/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:06.388Z] 
+[2026-04-06T05:11:06.388Z] 
+[2026-04-06T05:11:06.388Z] Stop (1 ms): Run in container: echo 37397 >'/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:06.388Z] Stop (6463 ms): Resolving Remote for VSC start
+[2026-04-06T05:11:06.556Z] Ignoring option 'skip-requirements-check': not supported for server.
+[2026-04-06T05:11:06.577Z] [05:11:06] Remote configuration data at /home/vscode/.vscode-remote
+[2026-04-06T05:11:06.578Z] [05:11:06] process arguments: {
+  _: [],
+  host: '127.0.0.1',
+  port: '0',
+  'connection-token-file': '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036',
+  'without-connection-token': false,
+  'disable-websocket-compression': false,
+  'print-startup-performance': false,
+  'print-ip-address': false,
+  'accept-server-license-terms': ********,
+  'server-data-dir': '/home/vscode/.vscode-remote',
+  'enable-smoke-test-driver': false,
+  'disable-telemetry': false,
+  'disable-experiments': false,
+  'disable-workspace-trust': false,
+  log: [ 'trace' ],
+  'force-disable-user-env': ********,
+  'enable-sync': false,
+  'use-test-resolver': false,
+  'extensions-download-dir': '/home/vscode/.vscode-remote/extensionsCache',
+  'install-extension': [ 'ms-vscode.live-server' ],
+  'install-builtin-extension': [
+    'GitHub.vscode-pull-request-github',
+    'github.github-vscode-theme',
+    'github.codespaces'
+  ],
+  'update-extensions': false,
+  'list-extensions': false,
+  'show-versions': false,
+  force: false,
+  'do-not-sync': ********,
+  'do-not-include-pack-dependencies': false,
+  'pre-release': false,
+  'start-server': ********,
+  'enable-remote-auto-shutdown': ********,
+  'remote-auto-shutdown-without-delay': false,
+  'use-host-proxy': false,
+  'without-browser-env-var': false,
+  help: false,
+  version: false,
+  'user-data-dir': '/home/vscode/.vscode-remote/data',
+  'builtin-extensions-dir': '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions',
+  'extensions-dir': '/home/vscode/.vscode-remote/extensions',
+  logsPath: '/home/vscode/.vscode-remote/data/logs/20260406T051106'
+}
+[2026-04-06T05:11:06.579Z] [05:11:06] 
+
+
+
+
+[2026-04-06T05:11:06.664Z] [05:11:06] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/data/Machine (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>),/home/vscode/.vscode-remote/data/Machine/settings.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-06T05:11:06.677Z] [05:11:06] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine'
+[2026-04-06T05:11:06.678Z] [05:11:06] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine/settings.json'
+[2026-04-06T05:11:06.689Z] [reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[2026-04-06T05:11:06.691Z] [05:11:06] ServerLifetime: scheduling shutdown timer
+[2026-04-06T05:11:06.693Z] [05:11:06] Installing builtin extensions passed via args...
+[2026-04-06T05:11:06.694Z] [05:11:06] Started scanning system extensions
+[2026-04-06T05:11:06.695Z] [05:11:06] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: null
+}
+[2026-04-06T05:11:06.695Z] [05:11:06] Installing extensions passed via args...
+[2026-04-06T05:11:06.699Z] [05:11:06] Extension host agent started.
+[2026-04-06T05:11:06.827Z] [05:11:06] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-06T05:11:06.829Z] [05:11:06] Started initializing default profile extensions in extensions installation folder. file:///home/vscode/.vscode-remote/extensions
+[2026-04-06T05:11:06.843Z] [05:11:06] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ms-azuretools.vscode-docker-2.0.0
+[2026-04-06T05:11:06.843Z] [05:11:06] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ritwickdey.liveserver-5.7.10
+[05:11:06] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/esbenp.prettier-vscode-12.4.0
+[05:11:06] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/eamodio.gitlens-2026.4.405
+[2026-04-06T05:11:06.845Z] [05:11:06] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions'
+[2026-04-06T05:11:06.866Z] [05:11:06] ComputeTargetPlatform: alpine-x64
+[2026-04-06T05:11:06.917Z] [05:11:06] [File Watcher (node.js)] [raw] ["rename"] extensions.json
+[05:11:06] [File Watcher (node.js)] [raw] ["change"] extensions.json
+[05:11:06] [File Watcher (node.js)] [ADDED] /home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:06.924Z] [05:11:06] Completed initializing default profile extensions in extensions installation folder. file:///home/vscode/.vscode-remote/extensions
+[2026-04-06T05:11:06.927Z] [05:11:06] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions/extensions.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-06T05:11:06.929Z] [05:11:06] Scanned user extensions: 0
+[2026-04-06T05:11:06.932Z] [05:11:06] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions/extensions.json'
+[2026-04-06T05:11:06.944Z] [05:11:06] Scanned system extensions: 33
+[2026-04-06T05:11:06.959Z] [05:11:06] ComputeTargetPlatform: alpine-x64
+[2026-04-06T05:11:06.992Z] [05:11:06] [File Watcher (node.js)]  >> normalized [ADDED] /home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:07.002Z] [05:11:07] [127.0.0.1][3717b58d][ExtensionHostConnection] - startParams language: en
+[05:11:07] [127.0.0.1][3717b58d][ExtensionHostConnection] - startParams env: {}
+[05:11:07] [127.0.0.1][3717b58d][ExtensionHostConnection] New connection established.
+[05:11:07] ServerLifetime: consumer 'ExtensionHost:3717b58d' active (total: 1)
+[05:11:07] ServerLifetime: cancelling shutdown timer
+[2026-04-06T05:11:07.003Z] [05:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-06T05:11:07.004Z] [05:11:07] [reconnection-grace-time] Setting VSCODE_RECONNECTION_GRACE_TIME env var for extension host: 10800000ms (10800s)
+[2026-04-06T05:11:07.012Z] [05:11:07] [127.0.0.1][3717b58d][ExtensionHostConnection] <463> Launched Extension Host Process.
+[2026-04-06T05:11:07.012Z] [05:11:07] [127.0.0.1][5a265fe0][ManagementConnection] New connection established.
+[2026-04-06T05:11:07.017Z] [05:11:07] [File Watcher (node.js)] [CHANGED] /home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:07.092Z] [05:11:07] [File Watcher (node.js)]  >> normalized [CHANGED] /home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:07.162Z] [05:11:07] [reconnection-grace-time] Server sending grace time to client: 10800000ms (10800s)
+[2026-04-06T05:11:07.167Z] [05:11:07] ExtensionManagementService.updateControlCache
+[05:11:07] Started scanning system extensions
+[2026-04-06T05:11:07.168Z] [05:11:07] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+}
+[2026-04-06T05:11:07.170Z] [05:11:07] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+}
+[2026-04-06T05:11:07.176Z] [05:11:07] Scanning extensions using UI language: en
+[2026-04-06T05:11:07.180Z] [05:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-06T05:11:07.181Z] [05:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-06T05:11:07.181Z] [05:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-06T05:11:07.182Z] [05:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-06T05:11:07.183Z] [05:11:07] #1: https://main.vscode-cdn.net/extensions/marketplace.json - begin GET WS { original: {}, headers: [Object: null prototype] {} }
+[2026-04-06T05:11:07.185Z] [05:11:07] #2: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/vscode-pull-request-github/latest - begin GET WS {
+  original: {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  },
+  headers: [Object: null prototype] {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  }
+}
+[2026-04-06T05:11:07.186Z] [05:11:07] #3: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/github-vscode-theme/latest - begin GET WS {
+  original: {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  },
+  headers: [Object: null prototype] {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  }
+}
+[2026-04-06T05:11:07.187Z] [05:11:07] #4: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/codespaces/latest - begin GET WS {
+  original: {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  },
+  headers: [Object: null prototype] {
+    'X-Market-Client-Id': 'VSCode 1.114.0',
+    'User-Agent': 'VSCode 1.114.0 (Code)',
+    'X-Market-User-Id': '0a26297b-e8cc-44a1-bb2b-f24933ac4fdd',
+    'VSCode-SessionId': '0a88230e2734b9a57fd6701d46c8c5bd8f07f983e096f1610283c193a405b8fe',
+    'Content-Type': 'application/json',
+    Accept: 'application/json;api-version=7.2-preview',
+    'Accept-Encoding': 'gzip'
+  }
+}
+[2026-04-06T05:11:07.239Z] [05:11:07] AbstractMcpResourceManagementService#populateLocalServers file:///home/vscode/.vscode-remote/data/User/mcp.json
+[2026-04-06T05:11:07.310Z] [05:11:07] Log level changed to info
+[2026-04-06T05:11:07.672Z] [05:11:07] Installing builtin extension 'github.codespaces'...
+[2026-04-06T05:11:07.682Z] [05:11:07] Installing builtin extension 'github.vscode-pull-request-github'...
+[2026-04-06T05:11:07.683Z] [05:11:07] Installing builtin extension 'github.github-vscode-theme'...
+[2026-04-06T05:11:07.809Z] [05:11:07] [127.0.0.1][3717b58d][ExtensionHostConnection] <463> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+[2026-04-06T05:11:09.513Z] [05:11:09] Getting Manifest... github.codespaces
+[05:11:09] Getting Manifest... github.vscode-pull-request-github
+[05:11:09] Getting Manifest... github.github-vscode-theme
+[2026-04-06T05:11:09.549Z] [05:11:09] Installing extension: github.github-vscode-theme {
+  isMachineScoped: ********,
+  installPreReleaseVersion: false,
+  isBuiltin: ********,
+  installGivenVersion: false,
+  isApplicationScoped: ********,
+  profileLocation: Ns {
+    scheme: 'file',
+    authority: '',
+    path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.114.0', date: '2026-04-01T09:27:11Z' }
+}
+[2026-04-06T05:11:09.550Z] [05:11:09] Installing extension: github.vscode-pull-request-github {
+  isMachineScoped: ********,
+  installPreReleaseVersion: false,
+  isBuiltin: ********,
+  installGivenVersion: false,
+  isApplicationScoped: ********,
+  profileLocation: Ns {
+    scheme: 'file',
+    authority: '',
+    path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.114.0', date: '2026-04-01T09:27:11Z' }
+}
+[05:11:09] Installing extension: github.codespaces {
+  isMachineScoped: ********,
+  installPreReleaseVersion: false,
+  isBuiltin: ********,
+  installGivenVersion: false,
+  isApplicationScoped: ********,
+  profileLocation: Ns {
+    scheme: 'file',
+    authority: '',
+    path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.114.0', date: '2026-04-01T09:27:11Z' }
+}
+[2026-04-06T05:11:12.218Z] [05:11:12] Extension signature verification result for github.github-vscode-theme: Success. Internal Code: 0. Executed: ********. Duration: 2469ms.
+[2026-04-06T05:11:12.300Z] [05:11:12] Extension signature verification result for github.codespaces: Success. Internal Code: 0. Executed: ********. Duration: 2535ms.
+[2026-04-06T05:11:12.306Z] [05:11:12] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.github-vscode-theme-6.3.5: github.github-vscode-theme
+[2026-04-06T05:11:12.323Z] [05:11:12] Renamed to /home/vscode/.vscode-remote/extensions/github.github-vscode-theme-6.3.5
+[2026-04-06T05:11:12.385Z] [05:11:12] Extension signature verification result for github.vscode-pull-request-github: Success. Internal Code: 0. Executed: ********. Duration: 2325ms.
+[2026-04-06T05:11:12.624Z] [05:11:12] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.vscode-pull-request-github-0.134.0: github.vscode-pull-request-github
+[2026-04-06T05:11:12.639Z] [05:11:12] Renamed to /home/vscode/.vscode-remote/extensions/github.vscode-pull-request-github-0.134.0
+[2026-04-06T05:11:12.706Z] [05:11:12] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.codespaces-1.18.12: github.codespaces
+[2026-04-06T05:11:12.714Z] [05:11:12] Renamed to /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.12
+[2026-04-06T05:11:12.723Z] [05:11:12] Extension installed successfully: github.github-vscode-theme file:///home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:12.723Z] [05:11:12] Extension installed successfully: github.vscode-pull-request-github file:///home/vscode/.vscode-remote/extensions/extensions.json
+[05:11:12] Extension installed successfully: github.codespaces file:///home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:12.726Z] [05:11:12] Extension 'github.github-vscode-theme' v6.3.5 was successfully installed.
+[05:11:12] Extension 'github.vscode-pull-request-github' v0.134.0 was successfully installed.
+[05:11:12] Extension 'github.codespaces' v1.18.12 was successfully installed.
+[05:11:12] Installing extensions...
+[2026-04-06T05:11:12.918Z] [05:11:12] Installing extension 'ms-vscode.live-server'...
+[2026-04-06T05:11:12.919Z] [05:11:12] Getting Manifest... ms-vscode.live-server
+[2026-04-06T05:11:12.924Z] [05:11:12] Installing extension: ms-vscode.live-server {
+  isMachineScoped: ********,
+  installPreReleaseVersion: false,
+  isApplicationScoped: ********,
+  isBuiltin: false,
+  installGivenVersion: false,
+  profileLocation: Ns {
+    scheme: 'file',
+    authority: '',
+    path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+    query: '',
+    fragment: '',
+    _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+    _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+  },
+  productVersion: { version: '1.114.0', date: '2026-04-01T09:27:11Z' }
+}
+[2026-04-06T05:11:14.460Z] [05:11:14] Extension signature verification result for ms-vscode.live-server: Success. Internal Code: 0. Executed: ********. Duration: 746ms.
+[2026-04-06T05:11:14.513Z] [05:11:14] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-vscode.live-server-0.4.18: ms-vscode.live-server
+[2026-04-06T05:11:14.520Z] [05:11:14] Renamed to /home/vscode/.vscode-remote/extensions/ms-vscode.live-server-0.4.18
+[2026-04-06T05:11:14.531Z] [05:11:14] Extension installed successfully: ms-vscode.live-server file:///home/vscode/.vscode-remote/extensions/extensions.json
+[2026-04-06T05:11:14.532Z] [05:11:14] Extension 'ms-vscode.live-server' v0.4.18 was successfully installed.
+[2026-04-06T05:11:42.922Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-06T05:11:42.922Z] Start: Resolving Remote for VSC start
+[2026-04-06T05:11:42.923Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:11:42.945Z] Stop (22 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:11:42.945Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:11:42.963Z] Stop (18 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:11:42.965Z] Start: Inspecting container
+[2026-04-06T05:11:42.965Z] Stop (0 ms): Inspecting container
+[2026-04-06T05:11:42.966Z] Start: Run in container: /bin/sh
+[2026-04-06T05:11:42.972Z] Start: Run in container: uname -m
+[2026-04-06T05:11:43.040Z] x86_64
+[2026-04-06T05:11:43.041Z] 
+[2026-04-06T05:11:43.041Z] Stop (69 ms): Run in container: uname -m
+[2026-04-06T05:11:43.041Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:11:43.053Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-06T05:11:43.053Z] 
+[2026-04-06T05:11:43.053Z] Stop (12 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:11:43.053Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:11:43.057Z] Stop (4 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:11:43.058Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:11:43.060Z] 
+[2026-04-06T05:11:43.060Z] 
+[2026-04-06T05:11:43.060Z] Stop (2 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:11:43.061Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:43.063Z] 
+[2026-04-06T05:11:43.063Z] 
+[2026-04-06T05:11:43.063Z] Exit code 1
+[2026-04-06T05:11:43.063Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:11:43.063Z] Start: Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:11:43.074Z] {
+	"files.exclude": {
+		"**/.git": ********,
+		"**/.codespaces": ********,
+		"**/exercise-monitor.log": ********,
+		"**/skills-introduction-to-git": ********
+	},
+	"livePreview.openPreviewTarget": "External Browser",
+	"livePreview.serverRoot": "stack-overflown/src",
+	"git.showActionButton": {
+		"publish": false
+	},
+	"github.codespaces.devcontainerChangedNotificationStyle": "none",
+	"scm.graph.showIncomingChanges": ********,
+	"scm.graph.showOutgoingChanges": ********,
+	"scm.defaultViewMode": "tree",
+	"scm.graph.badges": "all",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Alpine Linux v3.20\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apk`, `git`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-04-06T05:11:43.074Z] 
+[2026-04-06T05:11:43.074Z] Stop (11 ms): Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:11:43.075Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:11:43.077Z] 
+[2026-04-06T05:11:43.077Z] 
+[2026-04-06T05:11:43.077Z] Exit code 1
+[2026-04-06T05:11:43.077Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:11:43.078Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-06T05:11:43.078Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.080Z] 
+[2026-04-06T05:11:43.081Z] 
+[2026-04-06T05:11:43.081Z] Stop (3 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.081Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.084Z] 
+[2026-04-06T05:11:43.084Z] 
+[2026-04-06T05:11:43.084Z] Stop (3 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.084Z] Start: Run in container: /bin/sh
+[2026-04-06T05:11:43.089Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:43.090Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.099Z] 
+[2026-04-06T05:11:43.099Z] 
+[2026-04-06T05:11:43.099Z] Stop (10 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:43.100Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:43.175Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-06T05:11:43.175Z] 
+[2026-04-06T05:11:43.175Z] Stop (75 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:11:43.176Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-06T05:11:43.177Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:43.180Z] 
+[2026-04-06T05:11:43.181Z] 
+[2026-04-06T05:11:43.181Z] Stop (4 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:43.181Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:11:43.336Z] 
+[2026-04-06T05:11:43.336Z] 
+[2026-04-06T05:11:43.336Z] Stop (246 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.873Z] Stop (692 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:11:43.873Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:43.880Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-06T05:11:43.880Z] 
+[2026-04-06T05:11:43.880Z] Stop (7 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:11:43.880Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:11:43.887Z] Stop (7 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:11:43.889Z] Running extension host agents:
+[
+  {
+    "pid": "432",
+    "ppid": "0",
+    "pgrp": "432",
+    "cwd": "/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036",
+    "mntNS": "mnt:[4026532222]",
+    "cmd": "sh /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --install-extension ms-vscode.live-server --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check ",
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+      "HOSTNAME": "codespaces-60897d",
+      "CODESPACES": "********",
+      "ContainerVersion": "13",
+      "RepositoryName": "skills-introduction-to-git",
+      "SHELL": "/bin/bash",
+      "CHARSET": "UTF-8",
+      "HOME": "/home/vscode",
+      "LANG": "C.UTF-8",
+      "SHELL_LOGGED_IN": "********",
+      "USER": "vscode",
+      "SHLVL": "1",
+      "PAGER": "less",
+      "LC_COLLATE": "C",
+      "OLDPWD": "/",
+      "_": "/bin/cat",
+      "CLOUDENV_ENVIRONMENT_ID": "8dde8c33-42bd-45d5-9865-3476b1c28685",
+      "CODESPACE_NAME": "********",
+      "GITHUB_SERVER_URL": "********",
+      "GITHUB_API_URL": "********",
+      "GITHUB_GRAPHQL_URL": "********",
+      "GITHUB_REPOSITORY": "********",
+      "INTERNAL_VSCS_TARGET_URL": "********",
+      "GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN": "********",
+      "GITHUB_CODESPACE_TOKEN": "********",
+      "GITHUB_TOKEN": "********",
+      "GITHUB_USER": "********",
+      "FEATURE_SPARK_POST_COMMIT_CREATE_ITERATION": "********"
+    }
+  }
+]
+[2026-04-06T05:11:43.889Z] Start: Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.893Z] /vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-06T05:11:43.894Z] 
+[2026-04-06T05:11:43.894Z] Stop (5 ms): Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.894Z] Extension host agent is already running.
+[2026-04-06T05:11:43.894Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:11:43.898Z] 37397
+[2026-04-06T05:11:43.899Z] 
+[2026-04-06T05:11:43.899Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:11:43.899Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.903Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-06T05:11:43.903Z] 
+[2026-04-06T05:11:43.903Z] Stop (4 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:11:43.903Z] Stop (981 ms): Resolving Remote for VSC start
+[2026-04-06T05:23:07.506Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-06T05:23:07.506Z] Start: Resolving Remote for VSC start
+[2026-04-06T05:23:07.507Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:23:07.526Z] Stop (19 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:23:07.527Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:23:07.542Z] Stop (15 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:23:07.544Z] Start: Inspecting container
+[2026-04-06T05:23:07.544Z] Stop (0 ms): Inspecting container
+[2026-04-06T05:23:07.545Z] Start: Run in container: /bin/sh
+[2026-04-06T05:23:07.548Z] Start: Run in container: uname -m
+[2026-04-06T05:23:07.603Z] x86_64
+[2026-04-06T05:23:07.603Z] 
+[2026-04-06T05:23:07.603Z] Stop (55 ms): Run in container: uname -m
+[2026-04-06T05:23:07.603Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:23:07.608Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-06T05:23:07.608Z] 
+[2026-04-06T05:23:07.608Z] Stop (5 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:23:07.608Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:23:07.614Z] Stop (6 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:23:07.615Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:23:07.617Z] 
+[2026-04-06T05:23:07.617Z] 
+[2026-04-06T05:23:07.617Z] Stop (2 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:23:07.617Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:23:07.618Z] 
+[2026-04-06T05:23:07.619Z] 
+[2026-04-06T05:23:07.619Z] Exit code 1
+[2026-04-06T05:23:07.619Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:23:07.619Z] Start: Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:23:07.623Z] {
+	"files.exclude": {
+		"**/.git": ********,
+		"**/.codespaces": ********,
+		"**/exercise-monitor.log": ********,
+		"**/skills-introduction-to-git": ********
+	},
+	"livePreview.openPreviewTarget": "External Browser",
+	"livePreview.serverRoot": "stack-overflown/src",
+	"git.showActionButton": {
+		"publish": false
+	},
+	"github.codespaces.devcontainerChangedNotificationStyle": "none",
+	"scm.graph.showIncomingChanges": ********,
+	"scm.graph.showOutgoingChanges": ********,
+	"scm.defaultViewMode": "tree",
+	"scm.graph.badges": "all",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Alpine Linux v3.20\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apk`, `git`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-04-06T05:23:07.623Z] 
+[2026-04-06T05:23:07.623Z] Stop (4 ms): Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:23:07.624Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:23:07.625Z] 
+[2026-04-06T05:23:07.625Z] 
+[2026-04-06T05:23:07.625Z] Exit code 1
+[2026-04-06T05:23:07.625Z] Stop (1 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:23:07.626Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-06T05:23:07.626Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:07.627Z] 
+[2026-04-06T05:23:07.627Z] 
+[2026-04-06T05:23:07.627Z] Stop (1 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:07.627Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:07.629Z] 
+[2026-04-06T05:23:07.629Z] 
+[2026-04-06T05:23:07.629Z] Stop (2 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:07.629Z] Start: Run in container: /bin/sh
+[2026-04-06T05:23:07.632Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:07.632Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:07.635Z] 
+[2026-04-06T05:23:07.635Z] 
+[2026-04-06T05:23:07.635Z] Stop (3 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:07.635Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:07.659Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-06T05:23:07.659Z] 
+[2026-04-06T05:23:07.659Z] Stop (24 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:07.660Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-06T05:23:07.661Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:07.665Z] 
+[2026-04-06T05:23:07.665Z] 
+[2026-04-06T05:23:07.665Z] Stop (4 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:07.665Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:23:07.792Z] 
+[2026-04-06T05:23:07.792Z] 
+[2026-04-06T05:23:07.792Z] Stop (160 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:08.282Z] Stop (617 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:23:08.282Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:08.288Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-06T05:23:08.288Z] 
+[2026-04-06T05:23:08.288Z] Stop (6 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:08.288Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:23:08.293Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:23:08.295Z] Running extension host agents:
+[
+  {
+    "pid": "432",
+    "ppid": "0",
+    "pgrp": "432",
+    "cwd": "/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036",
+    "mntNS": "mnt:[4026532222]",
+    "cmd": "sh /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --install-extension ms-vscode.live-server --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check ",
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+      "HOSTNAME": "codespaces-60897d",
+      "CODESPACES": "********",
+      "ContainerVersion": "13",
+      "RepositoryName": "skills-introduction-to-git",
+      "SHELL": "/bin/bash",
+      "CHARSET": "UTF-8",
+      "HOME": "/home/vscode",
+      "LANG": "C.UTF-8",
+      "SHELL_LOGGED_IN": "********",
+      "USER": "vscode",
+      "SHLVL": "1",
+      "PAGER": "less",
+      "LC_COLLATE": "C",
+      "OLDPWD": "/",
+      "_": "/bin/cat",
+      "CLOUDENV_ENVIRONMENT_ID": "8dde8c33-42bd-45d5-9865-3476b1c28685",
+      "CODESPACE_NAME": "********",
+      "GITHUB_SERVER_URL": "********",
+      "GITHUB_API_URL": "********",
+      "GITHUB_GRAPHQL_URL": "********",
+      "GITHUB_REPOSITORY": "********",
+      "INTERNAL_VSCS_TARGET_URL": "********",
+      "GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN": "********",
+      "GITHUB_CODESPACE_TOKEN": "********",
+      "GITHUB_TOKEN": "********",
+      "GITHUB_USER": "********",
+      "FEATURE_SPARK_POST_COMMIT_CREATE_ITERATION": "********"
+    }
+  }
+]
+[2026-04-06T05:23:08.295Z] Start: Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:08.299Z] /vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-06T05:23:08.299Z] 
+[2026-04-06T05:23:08.299Z] Stop (4 ms): Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:08.299Z] Extension host agent is already running.
+[2026-04-06T05:23:08.299Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:23:08.304Z] 37397
+[2026-04-06T05:23:08.304Z] 
+[2026-04-06T05:23:08.304Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:23:08.304Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:08.309Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-06T05:23:08.309Z] 
+[2026-04-06T05:23:08.309Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:08.309Z] Stop (803 ms): Resolving Remote for VSC start
+[2026-04-06T05:23:08.737Z] [05:23:08] [127.0.0.1][283dc7a1][ManagementConnection] New connection established.
+[2026-04-06T05:23:08.773Z] [05:23:08] [127.0.0.1][51837425][ExtensionHostConnection] New connection established.
+[2026-04-06T05:23:08.779Z] [05:23:08] [127.0.0.1][51837425][ExtensionHostConnection] <5221> Launched Extension Host Process.
+[2026-04-06T05:23:09.870Z] [05:23:09] [127.0.0.1][51837425][ExtensionHostConnection] <5221> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+[2026-04-06T05:23:22.785Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-06T05:23:22.785Z] Start: Resolving Remote for VSC start
+[2026-04-06T05:23:22.786Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:23:22.805Z] Stop (19 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-06T05:23:22.805Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:23:22.829Z] Stop (24 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-06T05:23:22.831Z] Start: Inspecting container
+[2026-04-06T05:23:22.832Z] Stop (1 ms): Inspecting container
+[2026-04-06T05:23:22.834Z] Start: Run in container: /bin/sh
+[2026-04-06T05:23:22.839Z] Start: Run in container: uname -m
+[2026-04-06T05:23:22.924Z] x86_64
+[2026-04-06T05:23:22.924Z] 
+[2026-04-06T05:23:22.924Z] Stop (85 ms): Run in container: uname -m
+[2026-04-06T05:23:22.924Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:23:22.929Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-06T05:23:22.930Z] 
+[2026-04-06T05:23:22.930Z] Stop (6 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-06T05:23:22.930Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:23:22.935Z] Stop (5 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-06T05:23:22.937Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:23:22.938Z] 
+[2026-04-06T05:23:22.938Z] 
+[2026-04-06T05:23:22.938Z] Stop (1 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-06T05:23:22.938Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:23:22.940Z] 
+[2026-04-06T05:23:22.940Z] 
+[2026-04-06T05:23:22.940Z] Exit code 1
+[2026-04-06T05:23:22.940Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-06T05:23:22.940Z] Start: Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:23:22.944Z] {
+	"files.exclude": {
+		"**/.git": ********,
+		"**/.codespaces": ********,
+		"**/exercise-monitor.log": ********,
+		"**/skills-introduction-to-git": ********
+	},
+	"livePreview.openPreviewTarget": "External Browser",
+	"livePreview.serverRoot": "stack-overflown/src",
+	"git.showActionButton": {
+		"publish": false
+	},
+	"github.codespaces.devcontainerChangedNotificationStyle": "none",
+	"scm.graph.showIncomingChanges": ********,
+	"scm.graph.showOutgoingChanges": ********,
+	"scm.defaultViewMode": "tree",
+	"scm.graph.badges": "all",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Alpine Linux v3.20\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apk`, `git`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-04-06T05:23:22.945Z] 
+[2026-04-06T05:23:22.945Z] Stop (5 ms): Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-06T05:23:22.946Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:23:22.947Z] 
+[2026-04-06T05:23:22.947Z] 
+[2026-04-06T05:23:22.947Z] Exit code 1
+[2026-04-06T05:23:22.947Z] Stop (1 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-06T05:23:22.948Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-06T05:23:22.948Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:22.949Z] 
+[2026-04-06T05:23:22.949Z] 
+[2026-04-06T05:23:22.949Z] Stop (1 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:22.949Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:22.950Z] 
+[2026-04-06T05:23:22.950Z] 
+[2026-04-06T05:23:22.951Z] Stop (2 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:22.951Z] Start: Run in container: /bin/sh
+[2026-04-06T05:23:22.954Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:22.954Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:22.956Z] 
+[2026-04-06T05:23:22.956Z] 
+[2026-04-06T05:23:22.956Z] Stop (2 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:22.956Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:22.980Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-06T05:23:22.980Z] 
+[2026-04-06T05:23:22.980Z] Stop (24 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-06T05:23:22.980Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-06T05:23:22.981Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:22.984Z] 
+[2026-04-06T05:23:22.985Z] 
+[2026-04-06T05:23:22.985Z] Stop (4 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:22.985Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:23:23.124Z] 
+[2026-04-06T05:23:23.125Z] 
+[2026-04-06T05:23:23.125Z] Stop (171 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:23.674Z] Stop (689 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-06T05:23:23.674Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:23.680Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-06T05:23:23.680Z] 
+[2026-04-06T05:23:23.680Z] Stop (6 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-06T05:23:23.680Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:23:23.685Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-06T05:23:23.689Z] Running extension host agents:
+[
+  {
+    "pid": "432",
+    "ppid": "0",
+    "pgrp": "432",
+    "cwd": "/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036",
+    "mntNS": "mnt:[4026532222]",
+    "cmd": "sh /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --install-extension ms-vscode.live-server --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check ",
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+      "HOSTNAME": "codespaces-60897d",
+      "CODESPACES": "********",
+      "ContainerVersion": "13",
+      "RepositoryName": "skills-introduction-to-git",
+      "SHELL": "/bin/bash",
+      "CHARSET": "UTF-8",
+      "HOME": "/home/vscode",
+      "LANG": "C.UTF-8",
+      "SHELL_LOGGED_IN": "********",
+      "USER": "vscode",
+      "SHLVL": "1",
+      "PAGER": "less",
+      "LC_COLLATE": "C",
+      "OLDPWD": "/",
+      "_": "/bin/cat",
+      "CLOUDENV_ENVIRONMENT_ID": "8dde8c33-42bd-45d5-9865-3476b1c28685",
+      "CODESPACE_NAME": "********",
+      "GITHUB_SERVER_URL": "********",
+      "GITHUB_API_URL": "********",
+      "GITHUB_GRAPHQL_URL": "********",
+      "GITHUB_REPOSITORY": "********",
+      "INTERNAL_VSCS_TARGET_URL": "********",
+      "GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN": "********",
+      "GITHUB_CODESPACE_TOKEN": "********",
+      "GITHUB_TOKEN": "********",
+      "GITHUB_USER": "********",
+      "FEATURE_SPARK_POST_COMMIT_CREATE_ITERATION": "********"
+    }
+  }
+]
+[2026-04-06T05:23:23.689Z] Start: Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:23.693Z] /vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-06T05:23:23.693Z] 
+[2026-04-06T05:23:23.693Z] Stop (4 ms): Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:23.693Z] Extension host agent is already running.
+[2026-04-06T05:23:23.693Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:23:23.699Z] 37397
+[2026-04-06T05:23:23.699Z] 
+[2026-04-06T05:23:23.699Z] Stop (6 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-06T05:23:23.699Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:23.703Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-06T05:23:23.704Z] 
+[2026-04-06T05:23:23.704Z] Stop (5 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-06T05:23:23.704Z] Stop (919 ms): Resolving Remote for VSC start
+[2026-04-06T05:23:31.609Z] [05:23:31] [127.0.0.1][5a265fe0][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-04-06T05:28:08.908Z] [05:28:08] [127.0.0.1][3717b58d][ExtensionHostConnection] <463> Extension Host Process exited with code: 0, signal: null.
+[2026-04-06T05:48:48.597Z] [05:48:48] [127.0.0.1][283dc7a1][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-04-06T06:02:40.819Z] Terminated
+[2026-04-06T06:02:40.851Z] Stop (3094779 ms): Run in container: /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --install-builtin-extension GitHub.vscode-pull-request-github --install-builtin-extension github.github-vscode-theme --install-builtin-extension github.codespaces --install-extension ms-vscode.live-server --do-not-sync --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+[2026-04-06T06:02:40.862Z] Stop (2358028 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.856Z] Stop (3057890 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.860Z] Stop (3100889 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.874Z] Stop (3057790 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.875Z] Stop (3100782 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.872Z] Stop (2373327 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.878Z] Stop (2357927 ms): Run in container: /bin/sh
+[2026-04-06T06:02:40.876Z] Stop (2373247 ms): Run in container: /bin/sh
+[2026-04-07T19:11:01.420Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-07T19:11:01.420Z] Start: Resolving Remote for VSC start
+[2026-04-07T19:11:01.421Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-07T19:11:01.441Z] Stop (20 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-07T19:11:01.441Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-07T19:11:01.457Z] Stop (16 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-07T19:11:01.458Z] Start: Inspecting container
+[2026-04-07T19:11:01.458Z] Stop (0 ms): Inspecting container
+[2026-04-07T19:11:01.459Z] Start: Run in container: /bin/sh
+[2026-04-07T19:11:01.463Z] Start: Run in container: uname -m
+[2026-04-07T19:11:01.518Z] x86_64
+[2026-04-07T19:11:01.518Z] 
+[2026-04-07T19:11:01.518Z] Stop (55 ms): Run in container: uname -m
+[2026-04-07T19:11:01.518Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-07T19:11:01.523Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-07T19:11:01.523Z] 
+[2026-04-07T19:11:01.523Z] Stop (5 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-07T19:11:01.524Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-07T19:11:01.526Z] Stop (2 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-07T19:11:01.527Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-07T19:11:01.529Z] 
+[2026-04-07T19:11:01.529Z] 
+[2026-04-07T19:11:01.529Z] Stop (2 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-07T19:11:01.530Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:01.531Z] 
+[2026-04-07T19:11:01.531Z] 
+[2026-04-07T19:11:01.531Z] Exit code 1
+[2026-04-07T19:11:01.531Z] Stop (1 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:01.531Z] Start: Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-07T19:11:01.535Z] {
+	"files.exclude": {
+		"**/.git": ********,
+		"**/.codespaces": ********,
+		"**/exercise-monitor.log": ********,
+		"**/skills-introduction-to-git": ********
+	},
+	"livePreview.openPreviewTarget": "External Browser",
+	"livePreview.serverRoot": "stack-overflown/src",
+	"git.showActionButton": {
+		"publish": false
+	},
+	"github.codespaces.devcontainerChangedNotificationStyle": "none",
+	"scm.graph.showIncomingChanges": ********,
+	"scm.graph.showOutgoingChanges": ********,
+	"scm.defaultViewMode": "tree",
+	"scm.graph.badges": "all",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Alpine Linux v3.20\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apk`, `git`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-04-07T19:11:01.535Z] 
+[2026-04-07T19:11:01.535Z] Stop (4 ms): Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-07T19:11:01.536Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-07T19:11:01.538Z] 
+[2026-04-07T19:11:01.538Z] 
+[2026-04-07T19:11:01.538Z] Exit code 1
+[2026-04-07T19:11:01.538Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-07T19:11:01.538Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-07T19:11:01.538Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:01.539Z] 
+[2026-04-07T19:11:01.539Z] 
+[2026-04-07T19:11:01.539Z] Exit code 1
+[2026-04-07T19:11:01.539Z] Stop (1 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:01.540Z] Start: Run in container: /bin/sh
+[2026-04-07T19:11:01.542Z] Start: Run in container: apk info | grep -e '^libstdc++$' || (apk update && apk add libstdc++)
+[2026-04-07T19:11:01.542Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:01.544Z] 
+[2026-04-07T19:11:01.544Z] 
+[2026-04-07T19:11:01.544Z] Exit code 1
+[2026-04-07T19:11:01.544Z] Stop (2 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:01.545Z] Installing VS Code Server for commit e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-07T19:11:01.546Z] Start: Downloading VS Code Server
+[2026-04-07T19:11:01.546Z] e7fb5e96c0730b9deb70b33781f98e2f35975036 linux-alpine stable
+[2026-04-07T19:11:01.546Z] URL: https://update.code.visualstudio.com/commit:e7fb5e96c0730b9deb70b33781f98e2f35975036/server-linux-alpine/stable
+[2026-04-07T19:11:01.546Z] Path: /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz
+[2026-04-07T19:11:01.547Z] Starting download.
+[2026-04-07T19:11:02.129Z] libstdc++
+[2026-04-07T19:11:02.129Z] 
+[2026-04-07T19:11:02.129Z] Stop (587 ms): Run in container: apk info | grep -e '^libstdc++$' || (apk update && apk add libstdc++)
+[2026-04-07T19:11:02.369Z] Downloading data.
+[2026-04-07T19:11:03.916Z] Stop (2370 ms): Downloading VS Code Server
+[2026-04-07T19:11:03.917Z] Start: Unpacking VS Code Server
+[2026-04-07T19:11:03.917Z] e7fb5e96c0730b9deb70b33781f98e2f35975036 linux-alpine stable  
+[2026-04-07T19:11:03.918Z] Start: Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036_1775589063917
+[2026-04-07T19:11:05.940Z] Stop (2022 ms): Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/e7fb5e96c0730b9deb70b33781f98e2f35975036/vscode-server-linux-alpine.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036_1775589063917
+[2026-04-07T19:11:05.941Z] Stop (2024 ms): Unpacking VS Code Server
+[2026-04-07T19:11:05.941Z] Start: Run in container: mkdir -p '/home/vscode/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:05.949Z] 
+[2026-04-07T19:11:05.949Z] 
+[2026-04-07T19:11:05.949Z] Stop (8 ms): Run in container: mkdir -p '/home/vscode/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:05.949Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' && cd '/vscode/bin/linux-alpine' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-04-07T19:11:05.949Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:05.952Z] 
+[2026-04-07T19:11:05.952Z] 
+[2026-04-07T19:11:05.952Z] Stop (3 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:05.952Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:05.963Z] 
+[2026-04-07T19:11:05.963Z] 
+[2026-04-07T19:11:05.963Z] Stop (14 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036' && cd '/vscode/bin/linux-alpine' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-04-07T19:11:06.055Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-07T19:11:06.055Z] 
+[2026-04-07T19:11:06.055Z] Stop (103 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:06.055Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-07T19:11:06.056Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:06.058Z] 
+[2026-04-07T19:11:06.058Z] 
+[2026-04-07T19:11:06.058Z] Stop (2 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:06.058Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-07T19:11:06.326Z] Stop (268 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-07T19:11:06.326Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:06.329Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-07T19:11:06.329Z] 
+[2026-04-07T19:11:06.329Z] Stop (3 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:06.329Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-07T19:11:06.332Z] Stop (3 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-07T19:11:06.333Z] Running extension host agents:
+[]
+[2026-04-07T19:11:06.333Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null || (umask 377 && echo 'aca25f64-51d0-4373-a42c-624a3a2451a3' >'/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' && mv -n '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' && rm -f '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' && cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036')
+[2026-04-07T19:11:06.337Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-07T19:11:06.337Z] 
+[2026-04-07T19:11:06.337Z] Stop (4 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null || (umask 377 && echo 'aca25f64-51d0-4373-a42c-624a3a2451a3' >'/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' && mv -n '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036' && rm -f '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036-b0c1bc2a-9a46-40c5-a696-967d1de4e848' && cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036')
+[2026-04-07T19:11:06.337Z] Start: Starting VS Code Server
+[2026-04-07T19:11:06.337Z] Start: Preparing Extensions
+[2026-04-07T19:11:06.337Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:06.338Z] 
+[2026-04-07T19:11:06.338Z] 
+[2026-04-07T19:11:06.338Z] Exit code 1
+[2026-04-07T19:11:06.338Z] Stop (1 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:06.339Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && chown -R vscode /vscode/extensionsCache
+[2026-04-07T19:11:06.343Z] 
+[2026-04-07T19:11:06.343Z] 
+[2026-04-07T19:11:06.343Z] Stop (4 ms): Run in container: mkdir -p '/vscode/extensionsCache' && chown -R vscode /vscode/extensionsCache
+[2026-04-07T19:11:06.343Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/vscode/.vscode-remote/extensionsCache' || ********
+[2026-04-07T19:11:06.347Z] 
+[2026-04-07T19:11:06.347Z] ln: failed to create symbolic link '/home/vscode/.vscode-remote/extensionsCache': File exists
+[2026-04-07T19:11:06.347Z] Stop (4 ms): Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/vscode/.vscode-remote/extensionsCache' || ********
+[2026-04-07T19:11:06.347Z] Stop (10 ms): Preparing Extensions
+[2026-04-07T19:11:06.348Z] Start: Run in container: /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+[2026-04-07T19:11:06.808Z] *
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+[2026-04-07T19:11:06.816Z] Server bound to 127.0.0.1:43135 (IPv4)
+Extension host agent listening on 43135
+
+[2026-04-07T19:11:06.817Z] Stop (480 ms): Starting VS Code Server
+[2026-04-07T19:11:06.817Z] Start: Run in container: echo 43135 >'/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:06.818Z] 
+[2026-04-07T19:11:06.819Z] 
+[2026-04-07T19:11:06.819Z] Stop (2 ms): Run in container: echo 43135 >'/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:06.819Z] Stop (5399 ms): Resolving Remote for VSC start
+[2026-04-07T19:11:07.006Z] Ignoring option 'skip-requirements-check': not supported for server.
+[2026-04-07T19:11:07.106Z] [19:11:07] Remote configuration data at /home/vscode/.vscode-remote
+[2026-04-07T19:11:07.107Z] [19:11:07] process arguments: {
+  _: [],
+  host: '127.0.0.1',
+  port: '0',
+  'connection-token-file': '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036',
+  'without-connection-token': false,
+  'disable-websocket-compression': false,
+  'print-startup-performance': false,
+  'print-ip-address': false,
+  'accept-server-license-terms': ********,
+  'server-data-dir': '/home/vscode/.vscode-remote',
+  'enable-smoke-test-driver': false,
+  'disable-telemetry': false,
+  'disable-experiments': false,
+  'disable-workspace-trust': false,
+  log: [ 'trace' ],
+  'force-disable-user-env': ********,
+  'enable-sync': false,
+  'use-test-resolver': false,
+  'extensions-download-dir': '/home/vscode/.vscode-remote/extensionsCache',
+  'update-extensions': false,
+  'list-extensions': false,
+  'show-versions': false,
+  force: false,
+  'do-not-sync': false,
+  'do-not-include-pack-dependencies': false,
+  'pre-release': false,
+  'start-server': ********,
+  'enable-remote-auto-shutdown': ********,
+  'remote-auto-shutdown-without-delay': false,
+  'use-host-proxy': false,
+  'without-browser-env-var': false,
+  help: false,
+  version: false,
+  'user-data-dir': '/home/vscode/.vscode-remote/data',
+  'builtin-extensions-dir': '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036/extensions',
+  'extensions-dir': '/home/vscode/.vscode-remote/extensions',
+  logsPath: '/home/vscode/.vscode-remote/data/logs/20260407T191107'
+}
+[2026-04-07T19:11:07.107Z] [19:11:07] 
+
+
+
+
+[2026-04-07T19:11:07.195Z] [19:11:07] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/data/Machine (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>),/home/vscode/.vscode-remote/data/Machine/settings.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-07T19:11:07.209Z] [reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[2026-04-07T19:11:07.212Z] [19:11:07] ServerLifetime: scheduling shutdown timer
+[2026-04-07T19:11:07.214Z] [19:11:07] ExtensionManagementService#cleanUp
+[2026-04-07T19:11:07.215Z] [19:11:07] ExtensionManagementService#removeTempDeleteFolders
+[2026-04-07T19:11:07.217Z] [19:11:07] Extension host agent started.
+[2026-04-07T19:11:07.324Z] [19:11:07] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine'
+[2026-04-07T19:11:07.329Z] [19:11:07] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-07T19:11:07.331Z] [19:11:07] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine/settings.json'
+[19:11:07] No extensions are marked as removed.
+[2026-04-07T19:11:07.337Z] [19:11:07] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions/extensions.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-04-07T19:11:07.340Z] [19:11:07] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ms-azuretools.vscode-docker-2.0.0
+[19:11:07] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/dbaeumer.vscode-eslint-3.0.24
+[19:11:07] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ms-toolsai.jupyter-2025.10.2026040301
+[19:11:07] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ritwickdey.liveserver-5.7.10
+[2026-04-07T19:11:07.343Z] [19:11:07] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions'
+[2026-04-07T19:11:07.354Z] [19:11:07] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions/extensions.json'
+[2026-04-07T19:11:07.391Z] [19:11:07] [127.0.0.1][ac6a8647][ManagementConnection] New connection established.
+[2026-04-07T19:11:07.424Z] [19:11:07] [127.0.0.1][4cef2c86][ExtensionHostConnection] - startParams language: en
+[2026-04-07T19:11:07.424Z] [19:11:07] [127.0.0.1][4cef2c86][ExtensionHostConnection] - startParams env: {}
+[2026-04-07T19:11:07.426Z] [19:11:07] [127.0.0.1][4cef2c86][ExtensionHostConnection] New connection established.
+[19:11:07] ServerLifetime: consumer 'ExtensionHost:4cef2c86' active (total: 1)
+[19:11:07] ServerLifetime: cancelling shutdown timer
+[2026-04-07T19:11:07.429Z] [19:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-07T19:11:07.435Z] [19:11:07] [reconnection-grace-time] Setting VSCODE_RECONNECTION_GRACE_TIME env var for extension host: 10800000ms (10800s)
+[2026-04-07T19:11:07.445Z] [19:11:07] [127.0.0.1][4cef2c86][ExtensionHostConnection] <320> Launched Extension Host Process.
+[2026-04-07T19:11:07.533Z] [19:11:07] [reconnection-grace-time] Server sending grace time to client: 10800000ms (10800s)
+[2026-04-07T19:11:07.535Z] [19:11:07] ExtensionManagementService.updateControlCache
+[2026-04-07T19:11:07.539Z] [19:11:07] Started scanning system extensions
+[2026-04-07T19:11:07.539Z] [19:11:07] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+}
+[19:11:07] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+}
+[2026-04-07T19:11:07.540Z] [19:11:07] Scanning extensions using UI language: en
+[2026-04-07T19:11:07.546Z] [19:11:07] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-04-07T19:11:07.547Z] [19:11:07] Started scanning system extensions
+[2026-04-07T19:11:07.547Z] [19:11:07] Started scanning user extensions Ns {
+  scheme: 'file',
+  authority: '',
+  path: '/home/vscode/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/vscode/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/vscode/.vscode-remote/extensions/extensions.json'
+}
+[2026-04-07T19:11:07.557Z] [19:11:07] #1: https://main.vscode-cdn.net/extensions/marketplace.json - begin GET WS { original: {}, headers: [Object: null prototype] {} }
+[2026-04-07T19:11:07.630Z] [19:11:07] AbstractMcpResourceManagementService#populateLocalServers file:///home/vscode/.vscode-remote/data/User/mcp.json
+[2026-04-07T19:11:07.632Z] [19:11:07] Log level changed to info
+[2026-04-07T19:11:08.687Z] [19:11:08] [127.0.0.1][4cef2c86][ExtensionHostConnection] <320> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+[2026-04-07T19:11:20.573Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-04-07T19:11:20.573Z] Start: Resolving Remote for VSC start
+[2026-04-07T19:11:20.575Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-07T19:11:20.598Z] Stop (23 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-04-07T19:11:20.598Z] Start: Run: docker inspect --type container d130dcafad97
+[2026-04-07T19:11:20.613Z] Stop (15 ms): Run: docker inspect --type container d130dcafad97
+[2026-04-07T19:11:20.614Z] Start: Inspecting container
+[2026-04-07T19:11:20.615Z] Stop (1 ms): Inspecting container
+[2026-04-07T19:11:20.615Z] Start: Run in container: /bin/sh
+[2026-04-07T19:11:20.618Z] Start: Run in container: uname -m
+[2026-04-07T19:11:20.674Z] x86_64
+[2026-04-07T19:11:20.674Z] 
+[2026-04-07T19:11:20.674Z] Stop (56 ms): Run in container: uname -m
+[2026-04-07T19:11:20.674Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-07T19:11:20.679Z] NAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.20.8
+PRETTY_NAME="Alpine Linux v3.20"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[2026-04-07T19:11:20.679Z] 
+[2026-04-07T19:11:20.679Z] Stop (5 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-04-07T19:11:20.679Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-07T19:11:20.683Z] Stop (4 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'vscode' || grep -E '^vscode|^[^:]*:[^:]*:vscode:' /etc/passwd || ********)
+[2026-04-07T19:11:20.684Z] Start: Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-07T19:11:20.686Z] 
+[2026-04-07T19:11:20.687Z] 
+[2026-04-07T19:11:20.687Z] Stop (3 ms): Run in container: test -d '/home/vscode/.vscode-remote'
+[2026-04-07T19:11:20.687Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:20.689Z] 
+[2026-04-07T19:11:20.689Z] 
+[2026-04-07T19:11:20.689Z] Exit code 1
+[2026-04-07T19:11:20.689Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-04-07T19:11:20.689Z] Start: Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-07T19:11:20.693Z] {
+	"files.exclude": {
+		"**/.git": ********,
+		"**/.codespaces": ********,
+		"**/exercise-monitor.log": ********,
+		"**/skills-introduction-to-git": ********
+	},
+	"livePreview.openPreviewTarget": "External Browser",
+	"livePreview.serverRoot": "stack-overflown/src",
+	"git.showActionButton": {
+		"publish": false
+	},
+	"github.codespaces.devcontainerChangedNotificationStyle": "none",
+	"scm.graph.showIncomingChanges": ********,
+	"scm.graph.showOutgoingChanges": ********,
+	"scm.defaultViewMode": "tree",
+	"scm.graph.badges": "all",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Alpine Linux v3.20\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apk`, `git`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-04-07T19:11:20.693Z] 
+[2026-04-07T19:11:20.693Z] Stop (4 ms): Run in container: cat /home/vscode/.vscode-remote/data/Machine/settings.json
+[2026-04-07T19:11:20.694Z] Start: Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-07T19:11:20.696Z] 
+[2026-04-07T19:11:20.696Z] 
+[2026-04-07T19:11:20.696Z] Exit code 1
+[2026-04-07T19:11:20.696Z] Stop (2 ms): Run in container: test ! -f '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/vscode/.vscode-remote/data/Machine' && { > '/home/vscode/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-04-07T19:11:20.697Z] 
+Support for Alpine Linux is in preview.
+
+[2026-04-07T19:11:20.697Z] Start: Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:20.699Z] 
+[2026-04-07T19:11:20.699Z] 
+[2026-04-07T19:11:20.699Z] Stop (2 ms): Run in container: test -d '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:20.699Z] Start: Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:20.700Z] 
+[2026-04-07T19:11:20.700Z] 
+[2026-04-07T19:11:20.700Z] Stop (1 ms): Run in container: test -d '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:20.701Z] Start: Run in container: /bin/sh
+[2026-04-07T19:11:20.704Z] Start: Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:20.704Z] Start: Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:20.706Z] 
+[2026-04-07T19:11:20.706Z] 
+[2026-04-07T19:11:20.706Z] Stop (2 ms): Run in container: test -x '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:20.706Z] Start: Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:20.729Z] Warning: alpine distro detected, skipping GLIBCXX check
+[2026-04-07T19:11:20.729Z] 
+[2026-04-07T19:11:20.729Z] Stop (23 ms): Run in container: '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/helpers/check-requirements.sh'
+[2026-04-07T19:11:20.729Z] userEnvProbe: loginInteractiveShell (default)
+[2026-04-07T19:11:20.731Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:20.734Z] 
+[2026-04-07T19:11:20.735Z] 
+[2026-04-07T19:11:20.735Z] Stop (4 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:20.735Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-07T19:11:20.839Z] 
+[2026-04-07T19:11:20.839Z] 
+[2026-04-07T19:11:20.839Z] Stop (135 ms): Run in container: touch '/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:21.324Z] Stop (589 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-04-07T19:11:21.324Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:21.328Z] {
+	"CHARSET": "UTF-8",
+	"HOSTNAME": "codespaces-60897d",
+	"RepositoryName": "skills-introduction-to-git",
+	"CODESPACES": "********",
+	"ContainerVersion": "13",
+	"HOME": "/home/vscode",
+	"LANG": "C.UTF-8",
+	"SHELL_LOGGED_IN": "********",
+	"USER": "vscode",
+	"SHLVL": "1",
+	"PAGER": "less",
+	"LC_COLLATE": "C",
+	"PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+	"OLDPWD": "/",
+	"_": "/bin/cat"
+}
+[2026-04-07T19:11:21.328Z] 
+[2026-04-07T19:11:21.328Z] Stop (4 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-04-07T19:11:21.328Z] Start: Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-07T19:11:21.334Z] Stop (6 ms): Run in container: cat '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/product.json'
+[2026-04-07T19:11:21.336Z] Running extension host agents:
+[
+  {
+    "pid": "288",
+    "ppid": "0",
+    "pgrp": "288",
+    "cwd": "/vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036",
+    "mntNS": "mnt:[4026532222]",
+    "cmd": "sh /home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/vscode/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036 --extensions-download-dir /home/vscode/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check ",
+    "env": {
+      "PATH": "/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/vscode/.local/bin",
+      "HOSTNAME": "codespaces-60897d",
+      "CODESPACES": "********",
+      "ContainerVersion": "13",
+      "RepositoryName": "skills-introduction-to-git",
+      "SHELL": "/bin/bash",
+      "CHARSET": "UTF-8",
+      "HOME": "/home/vscode",
+      "LANG": "C.UTF-8",
+      "SHELL_LOGGED_IN": "********",
+      "USER": "vscode",
+      "SHLVL": "1",
+      "PAGER": "less",
+      "LC_COLLATE": "C",
+      "OLDPWD": "/",
+      "_": "/bin/cat",
+      "CLOUDENV_ENVIRONMENT_ID": "8dde8c33-42bd-45d5-9865-3476b1c28685",
+      "CODESPACE_NAME": "********",
+      "GITHUB_SERVER_URL": "********",
+      "GITHUB_API_URL": "********",
+      "GITHUB_GRAPHQL_URL": "********",
+      "GITHUB_REPOSITORY": "********",
+      "INTERNAL_VSCS_TARGET_URL": "********",
+      "GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN": "********",
+      "GITHUB_CODESPACE_TOKEN": "********",
+      "GITHUB_TOKEN": "********",
+      "GITHUB_USER": "********",
+      "FEATURE_SPARK_POST_COMMIT_CREATE_ITERATION": "********"
+    }
+  }
+]
+[2026-04-07T19:11:21.336Z] Start: Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:21.340Z] /vscode/bin/linux-alpine/e7fb5e96c0730b9deb70b33781f98e2f35975036
+[2026-04-07T19:11:21.340Z] 
+[2026-04-07T19:11:21.340Z] Stop (4 ms): Run in container: readlink -f '/home/vscode/.vscode-remote/bin/e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:21.340Z] Extension host agent is already running.
+[2026-04-07T19:11:21.340Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-07T19:11:21.346Z] 43135
+[2026-04-07T19:11:21.346Z] 
+[2026-04-07T19:11:21.346Z] Stop (6 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.devport-e7fb5e96c0730b9deb70b33781f98e2f35975036' 2>/dev/null
+[2026-04-07T19:11:21.346Z] Start: Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:21.350Z] 2a21292a-4998-4f59-ba8c-666f6deb77d8
+[2026-04-07T19:11:21.350Z] 
+[2026-04-07T19:11:21.350Z] Stop (4 ms): Run in container: cat '/home/vscode/.vscode-remote/data/Machine/.connection-token-e7fb5e96c0730b9deb70b33781f98e2f35975036'
+[2026-04-07T19:11:21.350Z] Stop (777 ms): Resolving Remote for VSC start

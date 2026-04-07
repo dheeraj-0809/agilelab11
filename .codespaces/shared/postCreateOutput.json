@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "name": "Finishing up...",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": null
+    },
+    {
+      "name": "Running postStartCommand...",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": "./${RepositoryName}/.devcontainer/post-start.sh"
+    },
+    {
+      "name": "Done",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": null
+    }
+  ]
+}
