@@ -1,9 +1,0 @@
-{
-  "steps": [
-    {
-      "name": "Running postStartCommand...",
-      "status": "succeeded",
-      "stepDetail": "./${RepositoryName}/.devcontainer/post-start.sh"
-    }
-  ]
-}
