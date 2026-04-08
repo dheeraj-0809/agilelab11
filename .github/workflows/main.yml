@@ -1,0 +1,9 @@
+name: Lab 11 CI
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Lab Verification
+        run: echo "GitHub Action is running successfully for Lab 11!"
